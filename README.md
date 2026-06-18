@@ -68,7 +68,6 @@ The trained model is exported to `.tflite` for fully on-device inference — no 
 │   │   └── Inter-Black.ttf, InterDisplay-Medium.ttf
 │   ├── images/
 │   │   └── logo, remedy images
-│   ├── Training and Finetuning.ipynb
 │   └── upload.jpg
 ├── android/
 ├── ios/
@@ -126,7 +125,8 @@ flutter run
 
 ## Model Training
 
-The training notebook (`Training_and_Finetuning.ipynb`) covers the full pipeline — dataset loading, augmentation, feature extraction phase, fine-tuning phase, evaluation, and TFLite export. See the notebook for details.
+Training notebook: [https://example.com/training-link](https://example.com/training-link) *(replace with your actual link)*  
+Dataset: [https://example.com/dataset-link](https://example.com/dataset-link) *(replace with your actual link)*
 
 ## Limitations
 
