@@ -125,7 +125,7 @@ flutter run
 
 ## Model Training
 
-Training notebook: [https://drive.google.com/file/d/1fNwbwZPcKK4ncedjK2OdIbTLv7hGDhU6/view?usp=sharing]([https://example.com/training-link](https://drive.google.com/file/d/1fNwbwZPcKK4ncedjK2OdIbTLv7hGDhU6/view?usp=sharing)) 
+Training notebook: [Training Notebook](https://drive.google.com/file/d/1fNwbwZPcKK4ncedjK2OdIbTLv7hGDhU6/view?usp=sharing) 
 Dataset: [https://example.com/dataset-link](https://example.com/dataset-link) *(replace with your actual link)*
 
 ## Limitations
